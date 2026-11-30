@@ -1,0 +1,91 @@
+body {
+    font-family: Arial;
+    background-color: #e8e8f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.profile {
+    background-color: white;
+    width: 300px;
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px gray;
+    position: relative;
+    animation: appear 1s;
+}
+
+.photo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.photo:hover {
+    transform: scale(1.15) rotate(10deg);
+}
+
+h1 {
+    color: #333;
+}
+
+h3 {
+    color: #777;
+    font-size: 16px;
+}
+
+p {
+    color: #555;
+    line-height: 1.5;
+}
+
+button {
+    background-color: #6655cc;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button:hover {
+    background-color: #443399;
+    transform: scale(1.1);
+}
+
+.decoration {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    color: #8877ee;
+    font-size: 30px;
+    animation: rotate 3s infinite linear;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}

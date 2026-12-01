@@ -3,29 +3,74 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Практична 7</title>
+    <title>Портфоліо</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="profile">
 
-        <div class="decoration">✦</div>
+    <header class="header">
+        <h1 class="header__logo">My Portfolio</h1>
 
-        <img src="bdb706a2bcf2b922a9a2cf8110d4ee4d.jpg" alt="Фото користувача" class="photo">
+        <nav class="header__menu">
+            <a href="#about">Про мене</a>
+            <a href="#skills">Навички</a>
+            <a href="#projects">Проєкти</a>
+        </nav>
+    </header>
 
-        <h1>Артем Фарина</h1>
-
-        <h3>Йоу, на зв'язку</h3>
+    <section class="about" id="about">
+        <h2>Про мене</h2>
 
         <p>
-            Привіт,мене звати Артем.
-            Я пишу сайти та пробую себе в створені ігор.
-            У вільний час люблю слухати музику,
-            грати в ігри та спати.
+            Привіт! Мене звати Артем.
+            Я навчаюся веброзробці та цікавлюся
+            створенням сайтів і програмуванням.
+            У майбутньому хочу стати професійним
+            веброзробником.
+        </p>
+    </section>
 
-        <button>Підписатися</button>
+    <section class="skills" id="skills">
+        <h2>Мої навички</h2>
 
-    </div>
+        <div class="skills__list">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Основи програмування</span>
+            <span>Робота з VS Code</span>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2>Мої проєкти</h2>
+
+        <div class="projects__list">
+
+            <div class="project-card">
+                <h3 class="project-card__title">Мій перший сайт</h3>
+                <p>Проста вебсторінка, створена за допомогою HTML.</p>
+                <button class="button">Детальніше</button>
+            </div>
+
+            <div class="project-card">
+                <h3 class="project-card__title">Профіль користувача</h3>
+                <p>Сторінка профілю з фотографією та анімаціями CSS.</p>
+                <button class="button">Детальніше</button>
+            </div>
+
+            <div class="project-card">
+                <h3 class="project-card__title">Сайт-портфоліо</h3>
+                <p>Моя особиста сторінка з інформацією про навички та роботи.</p>
+                <button class="button">Детальніше</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>2026 Моє портфоліо. Усі права захищені.</p>
+    </footer>
+
     
 </body>
 </html>

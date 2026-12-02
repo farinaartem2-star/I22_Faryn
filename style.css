@@ -1,89 +1,80 @@
 body {
     font-family: Arial;
     background-color: #eeeeee;
-    margin: 0;
+    margin: 20px;
 }
 
-header {
-    background-color: #333333;
-    color: white;
+h1 {
     text-align: center;
-    padding: 20px;
+    color: #333333;
 }
 
-nav a {
+p {
+    text-align: center;
+}
+
+.menu {
+    background-color: #333333;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.menu a {
     color: white;
     text-decoration: none;
-    margin: 10px;
+    margin: 15px;
 }
 
-main {
-    width: 90%;
-    max-width: 1000px;
-    margin: auto;
-}
-
-section {
-    background-color: white;
-    padding: 20px;
-    margin-top: 20px;
-}
-
-.info {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-}
-
-.info img {
-    width: 150px;
-    max-width: 100%;
-    height: auto;
-}
-
-.projects {
+.gallery {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 180px;
     gap: 15px;
+    grid-template-areas:
+        "big big photo tall"
+        "photo photo tall photo"
+        "big big photo photo";
 }
 
-.card {
-    background-color: #dddddd;
-    padding: 15px;
+.gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.big {
+    grid-column: span 2;
+}
+
+.tall {
+    grid-row: span 2;
 }
 
 footer {
     background-color: #333333;
     color: white;
-    text-align: center;
     padding: 10px;
     margin-top: 20px;
 }
 
-/* Для планшетів */
 @media (max-width: 900px) {
-    .info img {
-        width: 120px;
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas: none;
+    }
+
+    .big {
+        grid-column: auto;
+    }
+
+    .tall {
+        grid-row: auto;
     }
 }
 
-/* Для смартфонів */
 @media (max-width: 600px) {
-    .info {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .projects {
+    .gallery {
         grid-template-columns: 1fr;
-    }
-
-    nav a {
-        display: block;
-        margin: 10px;
-    }
-
-    h1 {
-        font-size: 24px;
     }
 }
